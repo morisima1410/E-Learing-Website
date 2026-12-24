@@ -1,0 +1,280 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Dashboard | EduSphere</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+
+    <script src="js/dashboard.js" defer></script>
+</head>
+
+<body class="dashboard-body">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <a href="index.html" class="logo sidebar-logo">
+            Edu<span>Sphere</span>
+        </a>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar" id="sidebarAvatar">S</div>
+            <h3 id="sidebarName">Student</h3>
+            <p>Student Account</p>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <p class="nav-label">MAIN MENU</p>
+
+            <a href="dashboard.html" class="sidebar-link active">
+                <span>▦</span> Dashboard
+            </a>
+
+            <a href="my-learning.html" class="sidebar-link">
+                <span>📚</span> My Learning
+            </a>
+
+            <a href="courses.html" class="sidebar-link">
+                <span>🎓</span> Explore Courses
+            </a>
+
+            <a href="certificates.html" class="sidebar-link">
+                <span>🏆</span> Certificates
+            </a>
+
+            <p class="nav-label">ACCOUNT</p>
+
+            <a href="index.html" class="sidebar-link">
+                <span>🏠</span> Home
+            </a>
+
+            <a href="contact.html" class="sidebar-link">
+                <span>✉️</span> Help & Support
+            </a>
+
+            <button class="sidebar-link logout-btn" id="logoutBtn">
+                <span>↪</span> Logout
+            </button>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Keep Learning. Keep Growing.</p>
+            <span>EduSphere © 2026</span>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- TOPBAR -->
+        <header class="dashboard-topbar">
+
+            <div class="topbar-left">
+                <button id="sidebarToggle" class="sidebar-toggle">☰</button>
+
+                <div>
+                    <h2>Student Dashboard</h2>
+                    <p>Welcome to your learning space</p>
+                </div>
+            </div>
+
+            <div class="topbar-right">
+                <span class="online-status">● Online</span>
+
+                <div class="topbar-avatar" id="topAvatar">S</div>
+            </div>
+
+        </header>
+
+
+        <!-- WELCOME -->
+        <section class="welcome-section">
+
+            <div>
+                <span class="welcome-tag">YOUR LEARNING JOURNEY</span>
+
+                <h1>
+                    Welcome back,
+                    <span id="welcomeName">Student</span>! 👋
+                </h1>
+
+                <p>
+                    Continue learning and take another step
+                    towards achieving your goals.
+                </p>
+            </div>
+
+            <a href="courses.html" class="dashboard-primary-btn">
+                Explore Courses →
+            </a>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <div class="stat-icon blue">📚</div>
+                <div>
+                    <p>Enrolled Courses</p>
+                    <h2 id="totalCourses">0</h2>
+                    <span>Courses joined</span>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">🏆</div>
+                <div>
+                    <p>Completed Courses</p>
+                    <h2 id="completedCourses">0</h2>
+                    <span>Courses completed</span>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange">⏱️</div>
+                <div>
+                    <p>Learning Progress</p>
+                    <h2 id="overallProgress">0%</h2>
+                    <span>Overall completion</span>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon purple">🎓</div>
+                <div>
+                    <p>Certificates</p>
+                    <h2 id="totalCertificates">0</h2>
+                    <span>Certificates earned</span>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- CONTENT GRID -->
+        <section class="dashboard-content-grid">
+
+            <!-- MY COURSES -->
+            <div class="dashboard-panel courses-panel">
+
+                <div class="panel-heading">
+                    <div>
+                        <h2>My Courses</h2>
+                        <p>Your enrolled learning programs</p>
+                    </div>
+
+                    <a href="my-learning.html">View All →</a>
+                </div>
+
+                <div id="myCoursesContainer" class="my-courses-list">
+
+                    <div class="empty-state">
+                        <div>📖</div>
+                        <h3>No courses enrolled yet</h3>
+                        <p>Explore our courses and start learning.</p>
+                        <a href="courses.html" class="dashboard-primary-btn">
+                            Explore Courses
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROFILE -->
+            <div class="dashboard-panel profile-panel">
+
+                <div class="panel-heading">
+                    <div>
+                        <h2>My Profile</h2>
+                        <p>Your account information</p>
+                    </div>
+                </div>
+
+                <div class="profile-details">
+
+                    <div class="large-avatar" id="profileAvatar">S</div>
+
+                    <h3 id="profileName">Student Name</h3>
+                    <p class="profile-role">EduSphere Student</p>
+
+                    <div class="profile-info">
+                        <div>
+                            <span>Full Name</span>
+                            <strong id="profileFullName">-</strong>
+                        </div>
+
+                        <div>
+                            <span>Email Address</span>
+                            <strong id="profileEmail">-</strong>
+                        </div>
+
+                        <div>
+                            <span>Account Type</span>
+                            <strong>Student</strong>
+                        </div>
+
+                        <div>
+                            <span>Member Since</span>
+                            <strong id="memberSince">-</strong>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RECOMMENDED -->
+        <section class="dashboard-panel recommended-panel">
+
+            <div class="panel-heading">
+                <div>
+                    <h2>Explore More Learning</h2>
+                    <p>Discover new skills and opportunities.</p>
+                </div>
+
+                <a href="courses.html">All Courses →</a>
+            </div>
+
+            <div class="recommendation-box">
+                <div>
+                    <span>START YOUR NEXT CHAPTER</span>
+                    <h2>Knowledge is your greatest investment.</h2>
+                    <p>Explore courses and build skills for your future.</p>
+
+                    <a href="courses.html" class="dashboard-primary-btn">
+                        Discover Courses →
+                    </a>
+                </div>
+
+                <div class="recommendation-icon">🚀</div>
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="dashboard-footer">
+            <p>© 2026 EduSphere. All Rights Reserved.</p>
+            <p>Learn Without Limits.</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
