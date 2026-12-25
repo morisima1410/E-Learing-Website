@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Course Details | EduSphere</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">
+                Edu<span>Sphere</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="courses.html" class="active">Courses</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn btn-primary">Get Started</a>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- Course Details Hero -->
+    <section class="detail-hero">
+        <div class="container">
+
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <a href="courses.html">Courses</a>
+                <span>/</span>
+                <span>Course Details</span>
+            </div>
+
+            <div id="courseDetails">
+                <div class="course-loading">
+                    Loading course details...
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Course Content -->
+    <section class="detail-content">
+        <div class="container detail-layout">
+
+            <div class="detail-main">
+
+                <div class="detail-panel">
+                    <span class="section-tag">ABOUT THIS COURSE</span>
+                    <h2>Course Overview</h2>
+                    <p id="courseDescription">
+                        Loading course information...
+                    </p>
+                </div>
+
+                <div class="detail-panel">
+                    <span class="section-tag">WHAT YOU WILL LEARN</span>
+                    <h2>Learning Outcomes</h2>
+
+                    <div id="learningOutcomes" class="learning-outcomes">
+                    </div>
+                </div>
+
+                <div class="detail-panel">
+                    <span class="section-tag">COURSE CONTENT</span>
+                    <h2>Course Curriculum</h2>
+
+                    <div id="courseCurriculum">
+                    </div>
+                </div>
+
+                <div class="detail-panel instructor-panel">
+                    <span class="section-tag">YOUR INSTRUCTOR</span>
+                    <h2>Meet Your Instructor</h2>
+
+                    <div class="instructor-info">
+                        <div class="instructor-avatar">👨‍🏫</div>
+
+                        <div>
+                            <h3 id="instructorName">Instructor</h3>
+                            <p>Professional Course Instructor</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Enrollment Card -->
+            <aside class="enrollment-card">
+
+                <div class="enrollment-icon" id="detailIcon">💻</div>
+
+                <span class="section-tag">START LEARNING TODAY</span>
+
+                <h3 id="sideCourseTitle">Course Name</h3>
+
+                <div class="enrollment-price" id="detailPrice">
+                    ₹1,499
+                </div>
+
+                <div class="enrollment-info">
+                    <div>
+                        <span>⏱</span>
+                        <span id="detailDuration">Duration</span>
+                    </div>
+
+                    <div>
+                        <span>📚</span>
+                        <span id="detailLessons">Lessons</span>
+                    </div>
+
+                    <div>
+                        <span>🎯</span>
+                        <span id="detailLevel">Level</span>
+                    </div>
+
+                    <div>
+                        <span>⭐</span>
+                        <span id="detailRating">Rating</span>
+                    </div>
+                </div>
+
+                <button id="enrollBtn" class="enroll-button">
+                    Enroll Now →
+                </button>
+
+                <p class="enrollment-note">
+                    Start your learning journey with EduSphere.
+                </p>
+
+            </aside>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div>
+                <a href="index.html" class="logo">
+                    Edu<span>Sphere</span>
+                </a>
+                <p>Learn today. Lead tomorrow.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="courses.html">Courses</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <p class="copyright">
+                © 2026 EduSphere. All rights reserved.
+            </p>
+
+        </div>
+    </footer>
+
+    <script src="js/courses.js"></script>
+    <script src="js/course-details.js"></script>
+
+</body>
+</html>

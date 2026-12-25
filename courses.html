@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Courses | EduSphere</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Edu<span>Sphere</span></a>
+
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="courses.html" class="active">Courses</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn btn-primary">Get Started</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Hero -->
+        <section class="courses-hero">
+            <div class="container">
+                <span class="section-tag">LEARN WITHOUT LIMITS</span>
+                <h1>Explore Our <span>Courses</span></h1>
+                <p>
+                    Discover new skills, learn from expert instructors,
+                    and take the next step in your career.
+                </p>
+
+                <div class="course-search">
+                    <span>⌕</span>
+                    <input
+                        type="search"
+                        id="courseSearch"
+                        placeholder="Search courses, skills or topics..."
+                    >
+                    <button type="button" id="searchBtn">Search</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Courses Section -->
+        <section class="courses-section">
+            <div class="container">
+
+                <div class="courses-heading">
+                    <div>
+                        <span class="section-tag">OUR LEARNING LIBRARY</span>
+                        <h2>Find Your Perfect Course</h2>
+                        <p>Choose a course that matches your goals.</p>
+                    </div>
+
+                    <div class="course-count">
+                        <strong id="courseCount">0</strong>
+                        <span>Courses Available</span>
+                    </div>
+                </div>
+
+                <!-- Category Filters -->
+                <div class="course-toolbar">
+                    <div class="category-filters" id="categoryFilters">
+                        <button class="filter-btn active" data-category="All">
+                            All Courses
+                        </button>
+                        <button class="filter-btn" data-category="Development">
+                            Development
+                        </button>
+                        <button class="filter-btn" data-category="Design">
+                            Design
+                        </button>
+                        <button class="filter-btn" data-category="Business">
+                            Business
+                        </button>
+                        <button class="filter-btn" data-category="Data Science">
+                            Data Science
+                        </button>
+                    </div>
+
+                    <select id="courseSort" class="course-sort">
+                        <option value="default">Sort By: Featured</option>
+                        <option value="rating">Highest Rated</option>
+                        <option value="title">Name: A to Z</option>
+                    </select>
+                </div>
+
+                <!-- Dynamic Course Cards -->
+                <div class="courses-grid" id="coursesGrid">
+                    <div class="course-loading">Loading courses...</div>
+                </div>
+
+                <!-- Empty State -->
+                <div class="course-empty" id="courseEmpty" hidden>
+                    <div class="empty-icon">⌕</div>
+                    <h3>No Courses Found</h3>
+                    <p>Try another keyword or select a different category.</p>
+                    <button class="btn btn-primary" id="resetFilters">
+                        Reset Filters
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Learning CTA -->
+        <section class="courses-cta">
+            <div class="container">
+                <div>
+                    <span class="section-tag">START YOUR JOURNEY</span>
+                    <h2>Your Next Skill Starts Here.</h2>
+                    <p>Join EduSphere and start learning something new today.</p>
+                </div>
+                <a href="register.html" class="btn btn-primary">
+                    Create Free Account →
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div>
+                <a href="index.html" class="logo">Edu<span>Sphere</span></a>
+                <p>Learn today. Lead tomorrow.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="courses.html">Courses</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <p class="copyright">
+                © 2026 EduSphere. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/courses.js"></script>
+</body>
+</html>
