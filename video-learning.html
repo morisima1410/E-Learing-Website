@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Learning | EduSphere</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/video-learning.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="container nav-container">
+        <a href="index.html" class="logo">Edu<span>Sphere</span></a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="my-learning.html">My Learning</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="my-learning.html" class="btn btn-outline">Back to Learning</a>
+        </div>
+    </div>
+</header>
+
+<main class="video-learning-page">
+    <div class="container">
+
+        <div class="video-breadcrumb">
+            <a href="dashboard.html">Dashboard</a>
+            <span>/</span>
+            <a href="my-learning.html">My Learning</a>
+            <span>/</span>
+            <span>Video Classroom</span>
+        </div>
+
+        <div class="video-heading">
+            <div>
+                <span class="section-tag">YOUR DIGITAL CLASSROOM</span>
+                <h1 id="videoCourseTitle">Video Learning</h1>
+                <p id="videoCourseDescription">Learn at your own pace.</p>
+            </div>
+
+            <div class="video-progress-box">
+                <span>Course Progress</span>
+                <strong id="courseProgressText">0%</strong>
+                <div class="video-progress-track">
+                    <div id="courseProgressBar"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-layout">
+
+            <section class="video-main">
+
+                <div class="youtube-player">
+                    <iframe
+                        id="youtubePlayer"
+                        src=""
+                        title="EduSphere Course Video"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+
+                <div class="video-info">
+
+                    <div class="lesson-top">
+                        <span class="section-tag" id="lessonNumber">LESSON 01</span>
+                        <span class="lesson-status" id="lessonStatus">Not Completed</span>
+                    </div>
+
+                    <h2 id="lessonTitle">Introduction</h2>
+
+                    <p id="lessonDescription">
+                        Start your learning journey.
+                    </p>
+
+                    <div class="video-actions">
+                        <button id="previousLesson" class="video-secondary-btn">
+                            ← Previous
+                        </button>
+
+                        <button id="completeLesson" class="video-complete-btn">
+                            ✓ Mark Completed
+                        </button>
+
+                        <button id="nextLesson" class="video-primary-btn">
+                            Next Lesson →
+                        </button>
+                    </div>
+
+                </div>
+            </section>
+
+            <aside class="video-playlist">
+
+                <div class="playlist-heading">
+                    <div>
+                        <span class="section-tag">COURSE CONTENT</span>
+                        <h3>Lessons Playlist</h3>
+                    </div>
+
+                    <span id="playlistCount">0 Lessons</span>
+                </div>
+
+                <div id="lessonPlaylist" class="lesson-list"></div>
+
+            </aside>
+
+        </div>
+
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="container footer-content">
+        <div>
+            <a href="index.html" class="logo">Edu<span>Sphere</span></a>
+            <p>Learn today. Lead tomorrow.</p>
+        </div>
+        <p class="copyright">© 2026 EduSphere. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="js/video-learning.js"></script>
+
+</body>
+</html>

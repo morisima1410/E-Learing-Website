@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Learning | EduSphere</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">
+                Edu<span>Sphere</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="courses.html">Courses</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="my-learning.html" class="active">My Learning</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="dashboard.html" class="btn btn-outline">
+                    My Dashboard
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="learning-hero">
+        <div class="container">
+
+            <span class="section-tag">YOUR LEARNING SPACE</span>
+
+            <h1>My <span>Learning</span></h1>
+
+            <p>
+                Keep learning, track your progress and achieve your goals.
+            </p>
+
+            <div class="learning-stats">
+
+                <div class="learning-stat">
+                    <strong id="totalEnrolled">0</strong>
+                    <span>Enrolled Courses</span>
+                </div>
+
+                <div class="learning-stat">
+                    <strong id="totalCompleted">0</strong>
+                    <span>Completed Courses</span>
+                </div>
+
+                <div class="learning-stat">
+                    <strong id="averageProgress">0%</strong>
+                    <span>Average Progress</span>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Learning Content -->
+    <section class="my-learning-section">
+
+        <div class="container">
+
+            <div class="learning-heading">
+                <div>
+                    <span class="section-tag">MY COURSES</span>
+                    <h2>Continue Your Learning</h2>
+                    <p>All your enrolled courses in one place.</p>
+                </div>
+
+                <a href="courses.html" class="browse-courses-btn">
+                    + Explore More Courses
+                </a>
+            </div>
+
+            <!-- Course Cards -->
+            <div class="my-learning-grid" id="myLearningGrid">
+            </div>
+
+            <!-- Empty State -->
+            <div class="learning-empty" id="learningEmpty" hidden>
+
+                <div class="learning-empty-icon">📚</div>
+
+                <h2>No Courses Enrolled Yet</h2>
+
+                <p>
+                    Start your learning journey by exploring our courses.
+                </p>
+
+                <a href="courses.html" class="browse-courses-btn">
+                    Explore Courses →
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div>
+                <a href="index.html" class="logo">
+                    Edu<span>Sphere</span>
+                </a>
+
+                <p>Learn today. Lead tomorrow.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="courses.html">Courses</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <p class="copyright">
+                © 2026 EduSphere. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+<script src="js/courses.js"></script>
+<script src="js/my-learning.js"></script>
+
+</body>
+</html>

@@ -1319,3 +1319,717 @@ img {
         font-size: 85px;
     }
 }
+
+/* =====================================
+   EDUSPHERE - MY LEARNING PAGE
+===================================== */
+
+.learning-hero {
+    padding: 65px 0;
+    background: linear-gradient(135deg, #eaf6ff, #ffffff);
+}
+
+.learning-hero h1 {
+    color: #102a43;
+    font-size: clamp(38px, 5vw, 52px);
+    margin: 15px 0;
+}
+
+.learning-hero h1 span {
+    color: #168de0;
+}
+
+.learning-hero p {
+    color: #64748b;
+    line-height: 1.7;
+}
+
+.learning-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 750px;
+    margin-top: 35px;
+}
+
+.learning-stat {
+    background: white;
+    padding: 22px;
+    border: 1px solid #e5edf5;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    box-shadow: 0 8px 25px rgba(15, 50, 80, 0.04);
+}
+
+.learning-stat strong {
+    color: #168de0;
+    font-size: 28px;
+}
+
+.learning-stat span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.my-learning-section {
+    padding: 65px 0 80px;
+    min-height: 400px;
+}
+
+.learning-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.learning-heading h2 {
+    color: #102a43;
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.learning-heading p {
+    color: #64748b;
+}
+
+.browse-courses-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #168de0;
+    color: white;
+    text-decoration: none;
+    padding: 13px 19px;
+    border-radius: 9px;
+    font-weight: 700;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.browse-courses-btn:hover {
+    background: #0874bd;
+    transform: translateY(-2px);
+}
+
+.my-learning-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.learning-course-card {
+    border: 1px solid #e5edf5;
+    border-radius: 16px;
+    background: white;
+    overflow: hidden;
+    transition: 0.3s;
+    box-shadow: 0 8px 25px rgba(15, 50, 80, 0.04);
+}
+
+.learning-course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(15, 50, 80, 0.1);
+}
+
+.learning-course-image {
+    min-height: 145px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #d8efff, #eff8ff);
+    font-size: 65px;
+}
+
+.learning-course-body {
+    padding: 22px;
+}
+
+.learning-course-category {
+    display: inline-block;
+    background: #eaf6ff;
+    color: #168de0;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.learning-course-body h3 {
+    color: #102a43;
+    font-size: 18px;
+    margin: 15px 0 10px;
+}
+
+.learning-course-body p {
+    color: #718096;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.learning-course-meta {
+    color: #64748b;
+    font-size: 12px;
+    margin: 17px 0;
+    line-height: 1.8;
+}
+
+.progress-heading {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #526477;
+    margin-bottom: 9px;
+}
+
+.learning-progress-track {
+    height: 8px;
+    border-radius: 20px;
+    background: #eaf0f5;
+    overflow: hidden;
+}
+
+.learning-progress-fill {
+    height: 100%;
+    border-radius: 20px;
+    background: linear-gradient(90deg, #168de0, #55b8f5);
+    transition: width 0.4s ease;
+}
+
+.learning-continue-btn {
+    display: block;
+    text-align: center;
+    background: #168de0;
+    color: white;
+    padding: 12px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.learning-continue-btn:hover {
+    background: #0874bd;
+}
+
+.learning-empty {
+    text-align: center;
+    padding: 60px 20px;
+    border: 1px dashed #cbdce9;
+    border-radius: 18px;
+    background: #fbfdff;
+}
+
+.learning-empty[hidden] {
+    display: none;
+}
+
+.learning-empty-icon {
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+.learning-empty h2 {
+    color: #102a43;
+    margin-bottom: 10px;
+}
+
+.learning-empty p {
+    color: #64748b;
+    margin-bottom: 22px;
+}
+
+@media (max-width: 900px) {
+    .my-learning-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .learning-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .learning-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .my-learning-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .learning-hero {
+        padding: 45px 0;
+    }
+}
+/* ==============================
+   ABOUT US PAGE
+============================== */
+
+.about-hero {
+    min-height: 570px;
+    padding: 90px 8%;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 60px;
+    background: linear-gradient(135deg, #f0f9ff, #ffffff);
+    overflow: hidden;
+}
+
+.about-hero-content {
+    max-width: 650px;
+}
+
+.about-tag,
+.about-section-heading span,
+.about-cta span {
+    color: #0284c7;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.about-hero h1 {
+    font-size: clamp(42px, 5vw, 65px);
+    line-height: 1.12;
+    color: #102a43;
+    margin: 22px 0;
+    font-weight: 800;
+}
+
+.about-hero h1 span {
+    color: #0ea5e9;
+}
+
+.about-hero-content > p {
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 550px;
+    margin-bottom: 30px;
+}
+
+.about-main-btn,
+.about-cta-btn {
+    display: inline-block;
+    padding: 15px 25px;
+    background: #0284c7;
+    color: white;
+    border-radius: 9px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.about-main-btn:hover,
+.about-cta-btn:hover {
+    background: #075985;
+    transform: translateY(-3px);
+}
+
+.about-hero-visual {
+    min-height: 370px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-visual-card {
+    width: 340px;
+    padding: 40px 30px;
+    text-align: center;
+    background: white;
+    border: 1px solid #e0f2fe;
+    border-radius: 25px;
+    box-shadow: 0 25px 70px rgba(2, 132, 199, 0.13);
+    z-index: 1;
+}
+
+.about-visual-icon {
+    width: 95px;
+    height: 95px;
+    margin: 0 auto 20px;
+    display: grid;
+    place-items: center;
+    font-size: 48px;
+    background: #e0f2fe;
+    border-radius: 25px;
+}
+
+.about-visual-card h3 {
+    color: #102a43;
+    font-size: 23px;
+}
+
+.about-visual-card > p {
+    color: #64748b;
+    margin: 12px 0 25px;
+}
+
+.visual-stats {
+    display: flex;
+    justify-content: space-around;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 20px;
+}
+
+.visual-stats div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.visual-stats strong {
+    color: #0284c7;
+    font-size: 18px;
+}
+
+.visual-stats small {
+    color: #64748b;
+}
+
+.floating-badge {
+    position: absolute;
+    padding: 13px 18px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.1);
+    color: #102a43;
+    font-size: 13px;
+    font-weight: 700;
+    animation: aboutFloat 3s ease-in-out infinite;
+}
+
+.badge-one {
+    top: 35px;
+    left: -10px;
+}
+
+.badge-two {
+    bottom: 35px;
+    right: -10px;
+    animation-delay: 1s;
+}
+
+@keyframes aboutFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+}
+
+/* MISSION */
+
+.about-mission,
+.about-process {
+    padding: 90px 8%;
+    background: white;
+}
+
+.about-section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.about-section-heading h2 {
+    color: #102a43;
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.about-section-heading p {
+    color: #64748b;
+    line-height: 1.7;
+}
+
+.mission-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.mission-card {
+    padding: 35px 28px;
+    border: 1px solid #e0f2fe;
+    border-radius: 18px;
+    background: #ffffff;
+    transition: 0.3s;
+}
+
+.mission-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(2, 132, 199, 0.1);
+    border-color: #7dd3fc;
+}
+
+.mission-icon {
+    width: 60px;
+    height: 60px;
+    display: grid;
+    place-items: center;
+    background: #e0f2fe;
+    border-radius: 15px;
+    font-size: 28px;
+    margin-bottom: 22px;
+}
+
+.mission-card h3 {
+    color: #102a43;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.mission-card p {
+    color: #64748b;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* WHY CHOOSE US */
+
+.about-why {
+    padding: 90px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 75px;
+    background: #f0f9ff;
+}
+
+.about-why-image {
+    min-height: 390px;
+    display: grid;
+    place-items: center;
+}
+
+.learning-illustration {
+    position: relative;
+    width: 340px;
+    height: 320px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    background: white;
+    border-radius: 30px;
+    box-shadow: 0 20px 50px rgba(2, 132, 199, 0.1);
+}
+
+.learning-illustration span {
+    position: relative;
+    z-index: 2;
+    width: 75px;
+    height: 75px;
+    display: grid;
+    place-items: center;
+    font-size: 35px;
+    background: #e0f2fe;
+    border-radius: 18px;
+}
+
+.illustration-circle {
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    background: #f0f9ff;
+    border-radius: 50%;
+}
+
+.about-why-content h2 {
+    color: #102a43;
+    font-size: 37px;
+    line-height: 1.3;
+    margin: 20px 0;
+}
+
+.about-why-content > p {
+    color: #64748b;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.why-feature {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.why-feature > span {
+    flex-shrink: 0;
+    width: 27px;
+    height: 27px;
+    display: grid;
+    place-items: center;
+    background: #d1fae5;
+    color: #059669;
+    border-radius: 50%;
+    font-weight: 800;
+}
+
+.why-feature h4 {
+    color: #102a43;
+    margin-bottom: 5px;
+}
+
+.why-feature p {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* PROCESS */
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.process-card {
+    position: relative;
+    padding: 30px 22px;
+    border: 1px solid #e0f2fe;
+    border-radius: 17px;
+    background: white;
+    transition: 0.3s;
+}
+
+.process-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(2, 132, 199, 0.1);
+}
+
+.process-number {
+    color: #bae6fd;
+    font-size: 35px;
+    font-weight: 800;
+}
+
+.process-icon {
+    font-size: 30px;
+    margin: 20px 0;
+}
+
+.process-card h3 {
+    color: #102a43;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.process-card p {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* CTA */
+
+.about-cta {
+    margin: 70px 8%;
+    padding: 65px 30px;
+    text-align: center;
+    background: linear-gradient(135deg, #075985, #0284c7, #38bdf8);
+    border-radius: 25px;
+}
+
+.about-cta span {
+    color: #e0f2fe;
+}
+
+.about-cta h2 {
+    color: white;
+    font-size: 35px;
+    margin: 18px 0;
+}
+
+.about-cta p {
+    color: #e0f2fe;
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+.about-cta-btn {
+    background: white;
+    color: #075985;
+}
+
+.about-cta-btn:hover {
+    background: #e0f2fe;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .about-hero,
+    .about-why {
+        grid-template-columns: 1fr;
+    }
+
+    .about-hero {
+        text-align: center;
+        padding: 65px 6%;
+    }
+
+    .about-hero-content > p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .mission-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .process-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .about-hero h1 {
+        font-size: 39px;
+    }
+
+    .about-visual-card {
+        width: 280px;
+    }
+
+    .floating-badge {
+        font-size: 11px;
+        padding: 10px;
+    }
+
+    .mission-grid,
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-mission,
+    .about-process,
+    .about-why {
+        padding: 60px 6%;
+    }
+
+    .about-section-heading h2,
+    .about-why-content h2,
+    .about-cta h2 {
+        font-size: 28px;
+    }
+
+    .learning-illustration {
+        width: 100%;
+        max-width: 310px;
+    }
+
+    .about-cta {
+        margin: 40px 5%;
+        padding: 45px 20px;
+    }
+}
+
+
