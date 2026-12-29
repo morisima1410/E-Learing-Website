@@ -1,19 +1,23 @@
 
-/* =====================================
-   EDUSPHERE STUDENT DASHBOARD
-===================================== */
+/* ==========================================
+   EDUSPHERE PREMIUM STUDENT DASHBOARD
+========================================== */
 
 .dashboard-body {
-    background: #f4f8fc;
+    background: #f3f8fd;
     min-height: 100vh;
+    overflow-x: hidden;
+    font-family: 'Inter', sans-serif;
 }
 
-/* SIDEBAR */
+/* ==========================================
+   SIDEBAR
+========================================== */
 
 .sidebar {
     width: 260px;
     height: 100vh;
-    background: #102b4e;
+    background: linear-gradient(160deg, #102b4e, #071c35);
     position: fixed;
     top: 0;
     left: 0;
@@ -22,6 +26,8 @@
     overflow-y: auto;
     display: flex;
     flex-direction: column;
+    box-shadow: 8px 0 30px rgba(16, 43, 78, 0.08);
+    transition: transform 0.4s ease;
 }
 
 .sidebar-logo {
@@ -46,6 +52,7 @@
     font-weight: 800;
     color: white;
     background: linear-gradient(135deg, #1689e8, #57baff);
+    box-shadow: 0 5px 18px rgba(22, 137, 232, 0.25);
 }
 
 .profile-avatar {
@@ -53,6 +60,11 @@
     height: 65px;
     margin: 0 auto 12px;
     font-size: 25px;
+    transition: transform 0.3s ease;
+}
+
+.profile-avatar:hover {
+    transform: scale(1.1) rotate(5deg);
 }
 
 .sidebar-profile h3 {
@@ -85,7 +97,7 @@
     gap: 13px;
     padding: 13px 14px;
     margin-bottom: 5px;
-    border-radius: 8px;
+    border-radius: 9px;
     color: #c3d2e2;
     font-size: 13px;
     font-weight: 600;
@@ -94,13 +106,14 @@
     font-family: inherit;
     text-align: left;
     cursor: pointer;
-    transition: 0.3s;
+    transition: all 0.3s ease;
 }
 
 .sidebar-link:hover,
 .sidebar-link.active {
-    background: #1d4771;
+    background: linear-gradient(100deg, #1d4771, #245786);
     color: white;
+    transform: translateX(5px);
 }
 
 .sidebar-link.active {
@@ -132,8 +145,9 @@
     font-size: 10px;
 }
 
-
-/* MAIN CONTENT */
+/* ==========================================
+   MAIN CONTENT
+========================================== */
 
 .dashboard-main {
     margin-left: 260px;
@@ -191,21 +205,38 @@
     padding: 7px 12px;
     font-size: 22px;
     cursor: pointer;
+    border-radius: 8px;
 }
 
-
-/* WELCOME */
+/* ==========================================
+   WELCOME SECTION
+========================================== */
 
 .welcome-section {
-    background: linear-gradient(115deg, #e3f3ff, #f3faff);
+    background: linear-gradient(115deg, #dff1ff, #f3faff, #e8f5ff);
     border: 1px solid #d9edff;
-    border-radius: 15px;
-    padding: 30px;
+    border-radius: 18px;
+    padding: 35px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 20px;
     margin-bottom: 28px;
+    position: relative;
+    overflow: hidden;
+    animation: dashboardFadeUp 0.7s ease both;
+}
+
+.welcome-section::after {
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: rgba(22, 137, 232, 0.07);
+    right: -65px;
+    top: -90px;
+    pointer-events: none;
 }
 
 .welcome-tag {
@@ -232,23 +263,28 @@
 
 .dashboard-primary-btn {
     display: inline-block;
-    padding: 12px 19px;
-    background: #1689e8;
+    padding: 13px 21px;
+    background: linear-gradient(135deg, #1689e8, #0870cc);
     color: white;
-    border-radius: 8px;
+    border-radius: 9px;
     font-size: 12px;
     font-weight: 700;
     white-space: nowrap;
-    transition: 0.3s;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 18px rgba(22, 137, 232, 0.2);
+    position: relative;
+    z-index: 1;
 }
 
 .dashboard-primary-btn:hover {
-    background: #0865bd;
-    transform: translateY(-3px);
+    background: linear-gradient(135deg, #0865bd, #07549e);
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(22, 137, 232, 0.3);
 }
 
-
-/* STATISTICS */
+/* ==========================================
+   STATISTICS
+========================================== */
 
 .stats-grid {
     display: grid;
@@ -262,10 +298,18 @@
     align-items: center;
     gap: 14px;
     background: white;
-    padding: 20px 16px;
+    padding: 22px 16px;
     border: 1px solid #e5edf5;
-    border-radius: 12px;
+    border-radius: 14px;
     box-shadow: 0 5px 20px rgba(20, 70, 120, 0.03);
+    transition: all 0.35s ease;
+    animation: dashboardFadeUp 0.7s ease both;
+}
+
+.stat-card:hover {
+    transform: translateY(-7px);
+    border-color: #b9ddfa;
+    box-shadow: 0 15px 35px rgba(22, 137, 232, 0.12);
 }
 
 .stat-icon {
@@ -275,8 +319,13 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    border-radius: 12px;
+    border-radius: 13px;
     font-size: 22px;
+    transition: transform 0.3s ease;
+}
+
+.stat-card:hover .stat-icon {
+    transform: rotate(-8deg) scale(1.1);
 }
 
 .stat-icon.blue {
@@ -311,8 +360,9 @@
     font-size: 10px;
 }
 
-
-/* DASHBOARD PANELS */
+/* ==========================================
+   DASHBOARD PANELS
+========================================== */
 
 .dashboard-content-grid {
     display: grid;
@@ -325,8 +375,15 @@
     background: white;
     padding: 23px;
     border: 1px solid #e5edf5;
-    border-radius: 13px;
+    border-radius: 15px;
     margin-bottom: 25px;
+    box-shadow: 0 5px 22px rgba(20, 70, 120, 0.025);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    animation: dashboardFadeUp 0.7s ease both;
+}
+
+.dashboard-panel:hover {
+    box-shadow: 0 12px 30px rgba(20, 70, 120, 0.07);
 }
 
 .panel-heading {
@@ -351,10 +408,16 @@
     color: #1689e8;
     font-size: 11px;
     font-weight: 700;
+    transition: color 0.3s ease;
 }
 
+.panel-heading > a:hover {
+    color: #07549e;
+}
 
-/* EMPTY STATE */
+/* ==========================================
+   EMPTY STATE
+========================================== */
 
 .empty-state {
     text-align: center;
@@ -364,6 +427,7 @@
 .empty-state > div {
     font-size: 40px;
     margin-bottom: 10px;
+    animation: emptyFloat 3s ease-in-out infinite;
 }
 
 .empty-state h3 {
@@ -377,8 +441,9 @@
     margin: 7px 0 18px;
 }
 
-
-/* PROFILE */
+/* ==========================================
+   PROFILE
+========================================== */
 
 .profile-details {
     text-align: center;
@@ -389,6 +454,11 @@
     height: 75px;
     margin: 5px auto 12px;
     font-size: 27px;
+    transition: transform 0.3s ease;
+}
+
+.large-avatar:hover {
+    transform: scale(1.08);
 }
 
 .profile-details h3 {
@@ -426,17 +496,24 @@
     overflow-wrap: anywhere;
 }
 
-
-/* RECOMMENDATION */
+/* ==========================================
+   RECOMMENDATION
+========================================== */
 
 .recommendation-box {
     background: linear-gradient(110deg, #e7f4ff, #f3faff);
-    border-radius: 12px;
-    padding: 28px;
+    border: 1px solid #d9edff;
+    border-radius: 15px;
+    padding: 30px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 20px;
+    transition: box-shadow 0.3s ease;
+}
+
+.recommendation-box:hover {
+    box-shadow: 0 12px 30px rgba(22, 137, 232, 0.1);
 }
 
 .recommendation-box span {
@@ -461,114 +538,26 @@
 
 .recommendation-icon {
     font-size: 65px;
+    animation: recommendationFloat 3s ease-in-out infinite;
 }
 
-
-/* FOOTER */
-
-.dashboard-footer {
-    padding: 22px 0;
-    border-top: 1px solid #e5edf5;
-    display: flex;
-    justify-content: space-between;
-    color: #91a0b2;
-    font-size: 10px;
-}
-
-
-/* RESPONSIVE */
-
-@media(max-width: 1100px) {
-
-    .stats-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .dashboard-content-grid {
-        grid-template-columns: 1fr;
-    }
-
-}
-
-@media(max-width: 768px) {
-
-    .sidebar {
-        transform: translateX(-100%);
-        transition: 0.3s;
-    }
-
-    .sidebar.open {
-        transform: translateX(0);
-    }
-
-    .dashboard-main {
-        margin-left: 0;
-        padding: 0 18px;
-    }
-
-    .sidebar-toggle {
-        display: block;
-    }
-
-    .welcome-section {
-        align-items: flex-start;
-        flex-direction: column;
-    }
-
-    .welcome-section h1 {
-        font-size: 23px;
-    }
-
-    .recommendation-box {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-}
-
-@media(max-width: 480px) {
-
-    .stats-grid {
-        grid-template-columns: 1fr 1fr;
-        gap: 10px;
-    }
-
-    .stat-card {
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 14px 10px;
-    }
-
-    .stat-card h2 {
-        font-size: 20px;
-    }
-
-    .dashboard-main {
-        padding: 0 12px;
-    }
-
-    .dashboard-panel {
-        padding: 16px;
-    }
-
-    .dashboard-footer {
-        flex-direction: column;
-        gap: 7px;
-    }
-
-    .topbar-left h2 {
-        font-size: 15px;
-    }
-
-}
-
-/* ENROLLED COURSE CARDS */
+/* ==========================================
+   ENROLLED COURSE CARDS
+========================================== */
 
 .enrolled-course {
     padding: 18px;
     margin-bottom: 14px;
     border: 1px solid #e5edf5;
-    border-radius: 10px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.enrolled-course:hover {
+    border-color: #a8d5fa;
+    background: #fbfdff;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(22, 137, 232, 0.07);
 }
 
 .enrolled-course-info {
@@ -602,7 +591,21 @@
     height: 100%;
     background: linear-gradient(90deg, #1689e8, #55baff);
     border-radius: 20px;
-    transition: width 0.5s ease;
+    transition: width 0.8s ease;
+    position: relative;
+}
+
+.progress-fill::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,0.35),
+        transparent
+    );
+    animation: progressShine 2s linear infinite;
 }
 
 .continue-link {
@@ -611,8 +614,198 @@
     color: #1689e8;
     font-size: 11px;
     font-weight: 700;
+    transition: transform 0.3s ease;
 }
 
 .continue-link:hover {
     color: #0865bd;
+    transform: translateX(5px);
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.dashboard-footer {
+    padding: 22px 0;
+    border-top: 1px solid #e5edf5;
+    display: flex;
+    justify-content: space-between;
+    color: #91a0b2;
+    font-size: 10px;
+}
+
+/* ==========================================
+   DASHBOARD ANIMATIONS
+========================================== */
+
+@keyframes dashboardFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes emptyFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-9px);
+    }
+}
+
+@keyframes recommendationFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(0);
+    }
+    50% {
+        transform: translateY(-10px) rotate(5deg);
+    }
+}
+
+@keyframes progressShine {
+    from {
+        transform: translateX(-100%);
+    }
+    to {
+        transform: translateX(100%);
+    }
+}
+
+/* ==========================================
+   RESPONSIVE - LAPTOP / TABLET
+========================================== */
+
+@media (max-width: 1100px) {
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashboard-content-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* ==========================================
+   RESPONSIVE - MOBILE
+========================================== */
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        transform: translateX(-100%);
+        transition: transform 0.35s ease;
+    }
+
+    .sidebar.open {
+        transform: translateX(0);
+    }
+
+    .dashboard-main {
+        margin-left: 0;
+        padding: 0 18px;
+    }
+
+    .sidebar-toggle {
+        display: block;
+    }
+
+    .welcome-section {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 25px;
+    }
+
+    .welcome-section h1 {
+        font-size: 23px;
+    }
+
+    .recommendation-box {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .dashboard-topbar {
+        gap: 10px;
+    }
+
+}
+
+/* ==========================================
+   RESPONSIVE - SMALL MOBILE
+========================================== */
+
+@media (max-width: 480px) {
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .stat-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 14px 10px;
+    }
+
+    .stat-card h2 {
+        font-size: 20px;
+    }
+
+    .dashboard-main {
+        padding: 0 12px;
+    }
+
+    .dashboard-panel {
+        padding: 16px;
+    }
+
+    .dashboard-footer {
+        flex-direction: column;
+        gap: 7px;
+    }
+
+    .topbar-left h2 {
+        font-size: 15px;
+    }
+
+    .topbar-right {
+        gap: 8px;
+    }
+
+    .online-status {
+        display: none;
+    }
+
+    .recommendation-box {
+        padding: 20px;
+    }
+
+    .recommendation-box h2 {
+        font-size: 19px;
+    }
+
+}
+
+/* ==========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
 }

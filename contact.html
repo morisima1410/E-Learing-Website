@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | EduSphere</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/contact.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="logo">Edu<span>Sphere.</span></a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="courses.html">Courses</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="login.html" class="btn-login">Login</a>
+            <a href="register.html" class="btn-primary">Get Started</a>
+        </div>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="contact-hero">
+    <span>GET IN TOUCH</span>
+    <h1>Let's Start a <strong>Conversation.</strong></h1>
+    <p>
+        Have a question about our courses or learning platform?
+        We are here to help you.
+    </p>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact-section">
+
+    <!-- CONTACT INFORMATION -->
+    <div class="contact-info">
+        <span class="contact-small-title">CONTACT INFORMATION</span>
+        <h2>We'd Love to Hear From You!</h2>
+
+        <p class="contact-description">
+            Whether you need help choosing a course, have a technical
+            question, or want to share feedback, send us a message.
+        </p>
+
+        <div class="contact-info-item">
+            <div class="contact-icon">✉️</div>
+            <div>
+                <h4>Email Us</h4>
+                <p>support@edusphere.com</p>
+            </div>
+        </div>
+
+        <div class="contact-info-item">
+            <div class="contact-icon">📞</div>
+            <div>
+                <h4>Call Us</h4>
+                <p>+91 XXXXX XXXXX</p>
+            </div>
+        </div>
+
+        <div class="contact-info-item">
+            <div class="contact-icon">📍</div>
+            <div>
+                <h4>Our Location</h4>
+                <p>India</p>
+            </div>
+        </div>
+
+        <div class="contact-info-item">
+            <div class="contact-icon">⏰</div>
+            <div>
+                <h4>Working Hours</h4>
+                <p>Monday – Saturday | 9 AM – 6 PM</p>
+            </div>
+        </div>
+
+        <div class="contact-social">
+            <h4>Connect With Us</h4>
+            <div class="social-links">
+                <a href="#" aria-label="Instagram">IG</a>
+                <a href="#" aria-label="Facebook">FB</a>
+                <a href="#" aria-label="LinkedIn">IN</a>
+                <a href="#" aria-label="YouTube">YT</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTACT FORM -->
+    <div class="contact-form-card">
+        <h2>Send Us a Message</h2>
+        <p>Fill out the form and we will get back to you.</p>
+
+        <form id="contactForm">
+
+            <div class="contact-form-row">
+                <div class="form-group">
+                    <label for="contactName">Full Name *</label>
+                    <input type="text" id="contactName"
+                           placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contactEmail">Email Address *</label>
+                    <input type="email" id="contactEmail"
+                           placeholder="Enter your email" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="contactSubject">Subject *</label>
+                <select id="contactSubject" required>
+                    <option value="">Select a subject</option>
+                    <option>Course Information</option>
+                    <option>Technical Support</option>
+                    <option>Account Related</option>
+                    <option>Payment Related</option>
+                    <option>Feedback</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="contactMessage">Your Message *</label>
+                <textarea id="contactMessage" rows="6"
+                    placeholder="Write your message here..."
+                    required></textarea>
+            </div>
+
+            <button type="submit" class="contact-submit-btn">
+                Send Message →
+            </button>
+
+            <p id="contactStatus" class="contact-status"></p>
+        </form>
+    </div>
+
+</section>
+
+<!-- FAQ -->
+<section class="contact-faq">
+    <div class="contact-heading">
+        <span>HELP CENTER</span>
+        <h2>Frequently Asked Questions</h2>
+        <p>Quick answers to common questions.</p>
+    </div>
+
+    <div class="faq-container">
+
+        <details class="faq-item">
+            <summary>How can I enroll in a course?</summary>
+            <p>
+                Visit our Courses page, select your preferred course
+                and click the Enroll Now button.
+            </p>
+        </details>
+
+        <details class="faq-item">
+            <summary>Can I learn at my own pace?</summary>
+            <p>
+                Yes. You can access your enrolled learning content
+                and continue lessons at your convenience.
+            </p>
+        </details>
+
+        <details class="faq-item">
+            <summary>How can I track my learning progress?</summary>
+            <p>
+                Visit the My Learning section to view your enrolled
+                courses and course progress.
+            </p>
+        </details>
+
+        <details class="faq-item">
+            <summary>How can I contact support?</summary>
+            <p>
+                Use the contact form above to send your question
+                or feedback.
+            </p>
+        </details>
+
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="contact-bottom-cta">
+    <h2>Still Have Questions?</h2>
+    <p>We are happy to help you on your learning journey.</p>
+    <a href="courses.html">Explore Courses →</a>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-brand">
+            <a href="index.html" class="logo">Edu<span>Sphere.</span></a>
+            <p>Empowering learners with knowledge, skills and opportunities.</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="courses.html">Courses</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="footer-links">
+            <h4>Learning</h4>
+            <a href="my-learning.html">My Learning</a>
+            <a href="certificates.html">Certificates</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 EduSphere. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="js/contact.js"></script>
+</body>
+</html>

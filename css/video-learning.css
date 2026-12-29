@@ -1,13 +1,18 @@
 
 /* =========================================
-   EDUSPHERE VIDEO LEARNING
+   EDUSPHERE PREMIUM VIDEO LEARNING
 ========================================= */
 
 .video-learning-page {
     min-height: 75vh;
     padding: 35px 0 75px;
-    background: #f5f9fd;
+    background: linear-gradient(180deg, #f2f8ff, #f8fbff);
+    animation: videoPageEnter 0.6s ease both;
 }
+
+/* =========================================
+   BREADCRUMB
+========================================= */
 
 .video-breadcrumb {
     display: flex;
@@ -21,7 +26,16 @@
 .video-breadcrumb a {
     color: #168de0;
     text-decoration: none;
+    transition: color 0.3s ease;
 }
+
+.video-breadcrumb a:hover {
+    color: #07549e;
+}
+
+/* =========================================
+   VIDEO HEADING
+========================================= */
 
 .video-heading {
     display: flex;
@@ -35,18 +49,31 @@
     color: #102a43;
     font-size: clamp(28px, 4vw, 40px);
     margin: 12px 0;
+    line-height: 1.2;
 }
 
 .video-heading p {
     color: #64748b;
+    line-height: 1.6;
 }
+
+/* =========================================
+   VIDEO PROGRESS
+========================================= */
 
 .video-progress-box {
     min-width: 230px;
-    padding: 17px;
+    padding: 19px;
     background: white;
     border: 1px solid #e5edf5;
-    border-radius: 13px;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(15, 50, 80, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.video-progress-box:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(22, 141, 224, 0.12);
 }
 
 .video-progress-box span {
@@ -60,7 +87,7 @@
 }
 
 .video-progress-track {
-    height: 8px;
+    height: 9px;
     background: #eaf0f5;
     border-radius: 20px;
     overflow: hidden;
@@ -70,9 +97,28 @@
 .video-progress-track div {
     height: 100%;
     width: 0;
-    background: linear-gradient(90deg, #168de0, #55b8f5);
-    transition: width 0.3s;
+    background: linear-gradient(90deg, #168de0, #55b8f5, #7dd3fc);
+    border-radius: 20px;
+    transition: width 0.7s ease;
+    position: relative;
 }
+
+.video-progress-track div::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,0.5),
+        transparent
+    );
+    animation: videoProgressShine 2s linear infinite;
+}
+
+/* =========================================
+   MAIN VIDEO LAYOUT
+========================================= */
 
 .video-layout {
     display: grid;
@@ -85,25 +131,42 @@
 .video-playlist {
     background: white;
     border: 1px solid #e5edf5;
-    border-radius: 16px;
+    border-radius: 17px;
     overflow: hidden;
     box-shadow: 0 8px 25px rgba(15, 50, 80, 0.04);
+    transition: box-shadow 0.3s ease;
 }
+
+.video-main:hover,
+.video-playlist:hover {
+    box-shadow: 0 15px 35px rgba(15, 50, 80, 0.08);
+}
+
+/* =========================================
+   YOUTUBE PLAYER
+========================================= */
 
 .youtube-player {
     width: 100%;
     aspect-ratio: 16 / 9;
-    background: #102a43;
+    background: linear-gradient(135deg, #102a43, #071c35);
+    position: relative;
+    overflow: hidden;
 }
 
 .youtube-player iframe {
     width: 100%;
     height: 100%;
     border: none;
+    display: block;
 }
 
+/* =========================================
+   VIDEO INFORMATION
+========================================= */
+
 .video-info {
-    padding: 25px;
+    padding: 27px;
 }
 
 .lesson-top {
@@ -117,9 +180,10 @@
     background: #fff6e6;
     color: #b7791f;
     border-radius: 20px;
-    padding: 7px 12px;
+    padding: 8px 13px;
     font-size: 11px;
     font-weight: 700;
+    transition: all 0.3s ease;
 }
 
 .lesson-status.completed {
@@ -131,12 +195,18 @@
     color: #102a43;
     font-size: 25px;
     margin: 17px 0 10px;
+    line-height: 1.4;
 }
 
 .video-info p {
     color: #64748b;
-    line-height: 1.7;
+    line-height: 1.8;
+    font-size: 14px;
 }
+
+/* =========================================
+   VIDEO ACTION BUTTONS
+========================================= */
 
 .video-actions {
     display: flex;
@@ -147,16 +217,21 @@
 
 .video-actions button {
     border: none;
-    padding: 12px 17px;
-    border-radius: 9px;
+    padding: 13px 19px;
+    border-radius: 10px;
     font-size: 13px;
     font-weight: 700;
     cursor: pointer;
-    transition: 0.25s;
+    transition: all 0.3s ease;
 }
 
 .video-actions button:hover:not(:disabled) {
-    transform: translateY(-2px);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(22, 141, 224, 0.15);
+}
+
+.video-actions button:active:not(:disabled) {
+    transform: scale(0.97);
 }
 
 .video-actions button:disabled {
@@ -166,18 +241,26 @@
 
 .video-primary-btn,
 .video-complete-btn {
-    background: #168de0;
+    background: linear-gradient(135deg, #168de0, #0870c7);
     color: white;
 }
 
 .video-complete-btn {
-    background: #0c9b69;
+    background: linear-gradient(135deg, #0c9b69, #087c53);
 }
 
 .video-secondary-btn {
     color: #168de0;
     background: #eaf6ff;
 }
+
+.video-secondary-btn:hover:not(:disabled) {
+    background: #d8efff;
+}
+
+/* =========================================
+   PLAYLIST
+========================================= */
 
 .video-playlist {
     padding: 22px;
@@ -194,13 +277,21 @@
 .playlist-heading h3 {
     color: #102a43;
     margin-top: 8px;
+    font-size: 18px;
 }
 
 .playlist-heading > span {
     color: #168de0;
     font-size: 12px;
     font-weight: 700;
+    background: #eaf6ff;
+    padding: 7px 11px;
+    border-radius: 20px;
 }
+
+/* =========================================
+   LESSON LIST
+========================================= */
 
 .lesson-list {
     display: flex;
@@ -208,6 +299,23 @@
     gap: 11px;
     max-height: 650px;
     overflow-y: auto;
+    padding-right: 5px;
+    scrollbar-width: thin;
+    scrollbar-color: #a9d9fa #f1f6fa;
+}
+
+.lesson-list::-webkit-scrollbar {
+    width: 5px;
+}
+
+.lesson-list::-webkit-scrollbar-track {
+    background: #f1f6fa;
+    border-radius: 10px;
+}
+
+.lesson-list::-webkit-scrollbar-thumb {
+    background: #a9d9fa;
+    border-radius: 10px;
 }
 
 .lesson-item {
@@ -216,22 +324,25 @@
     text-align: left;
     align-items: center;
     gap: 12px;
-    padding: 13px;
+    padding: 14px;
     border: 1px solid #e5edf5;
     background: white;
-    border-radius: 11px;
+    border-radius: 12px;
     cursor: pointer;
-    transition: 0.25s;
+    transition: all 0.3s ease;
 }
 
 .lesson-item:hover {
     background: #f4faff;
     border-color: #9bd4f9;
+    transform: translateX(4px);
+    box-shadow: 0 5px 15px rgba(22, 141, 224, 0.06);
 }
 
 .lesson-item.active {
-    background: #eaf6ff;
+    background: linear-gradient(110deg, #eaf6ff, #f5fbff);
     border-color: #168de0;
+    box-shadow: 0 5px 18px rgba(22, 141, 224, 0.1);
 }
 
 .lesson-number {
@@ -243,6 +354,14 @@
     background: #eaf6ff;
     color: #168de0;
     font-weight: 700;
+    font-size: 12px;
+    transition: all 0.3s ease;
+}
+
+.lesson-item.active .lesson-number {
+    background: #168de0;
+    color: white;
+    transform: scale(1.08);
 }
 
 .lesson-text {
@@ -268,7 +387,12 @@
     color: #0c9b69;
     font-size: 17px;
     font-weight: 800;
+    animation: lessonCheckPop 0.35s ease;
 }
+
+/* =========================================
+   VIDEO ERROR
+========================================= */
 
 .video-error {
     padding: 35px 20px;
@@ -278,29 +402,100 @@
     border-radius: 12px;
 }
 
-@media(max-width: 900px) {
+/* =========================================
+   ANIMATIONS
+========================================= */
+
+@keyframes videoPageEnter {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes videoProgressShine {
+    from {
+        transform: translateX(-100%);
+    }
+
+    to {
+        transform: translateX(100%);
+    }
+}
+
+@keyframes lessonCheckPop {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
     .video-layout {
         grid-template-columns: 1fr;
     }
 
     .video-playlist {
         width: 100%;
+        box-sizing: border-box;
     }
+
+    .lesson-list {
+        max-height: 450px;
+    }
+
 }
 
-@media(max-width: 600px) {
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .video-learning-page {
+        padding: 25px 0 50px;
+    }
+
     .video-heading {
         flex-direction: column;
         align-items: stretch;
     }
 
+    .video-heading h1 {
+        font-size: 28px;
+    }
+
     .video-progress-box {
         width: 100%;
+        min-width: 0;
         box-sizing: border-box;
     }
 
     .video-info {
         padding: 18px;
+    }
+
+    .video-info h2 {
+        font-size: 21px;
+    }
+
+    .video-info p {
+        font-size: 13px;
     }
 
     .video-actions {
@@ -310,4 +505,53 @@
     .video-actions button {
         width: 100%;
     }
+
+    .video-playlist {
+        padding: 17px;
+    }
+
+    .lesson-item {
+        padding: 11px;
+    }
+
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+    .video-heading h1 {
+        font-size: 25px;
+    }
+
+    .video-info h2 {
+        font-size: 19px;
+    }
+
+    .playlist-heading h3 {
+        font-size: 16px;
+    }
+
+    .lesson-text strong {
+        font-size: 11px;
+    }
+
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
 }

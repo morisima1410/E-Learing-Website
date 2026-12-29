@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Certificates | EduSphere</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/certificates.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="logo">Edu<span>Sphere.</span></a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="courses.html">Courses</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="dashboard.html" class="btn-login">Dashboard</a>
+            <a href="my-learning.html" class="btn-primary">My Learning</a>
+        </div>
+    </div>
+</header>
+
+<section class="certificate-hero">
+    <span>YOUR ACHIEVEMENTS</span>
+    <h1>My <strong>Certificates</strong></h1>
+    <p>
+        Celebrate your learning journey and showcase the skills
+        you have achieved with EduSphere.
+    </p>
+</section>
+
+<main class="certificate-container">
+
+    <div class="certificate-summary">
+        <div class="summary-card">
+            <span>🏆</span>
+            <div>
+                <h3 id="certificateCount">0</h3>
+                <p>Total Certificates</p>
+            </div>
+        </div>
+
+        <div class="summary-card">
+            <span>📚</span>
+            <div>
+                <h3 id="completedCourses">0</h3>
+                <p>Completed Courses</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="certificate-heading">
+        <div>
+            <h2>My Achievements</h2>
+            <p>Your earned course certificates appear here.</p>
+        </div>
+    </div>
+
+    <div id="certificatesGrid" class="certificates-grid"></div>
+
+    <div id="certificateEmpty" class="certificate-empty">
+        <div>🎓</div>
+        <h3>No Certificates Yet</h3>
+        <p>
+            Complete an enrolled course to unlock your certificate.
+        </p>
+        <a href="my-learning.html">Continue Learning →</a>
+    </div>
+
+</main>
+
+<!-- CERTIFICATE PREVIEW MODAL -->
+<div id="certificateModal" class="certificate-modal">
+    <div class="certificate-modal-content">
+        <button id="closeCertificate" class="close-certificate">×</button>
+
+        <div id="printableCertificate" class="printable-certificate">
+            <div class="certificate-border">
+
+                <div class="certificate-logo">Edu<span>Sphere.</span></div>
+
+                <div class="certificate-decoration">✦ ✦ ✦</div>
+
+                <h1>CERTIFICATE</h1>
+                <h2>OF COMPLETION</h2>
+
+                <p class="cert-intro">This certificate is proudly presented to</p>
+
+                <h3 id="previewStudentName">Student Name</h3>
+
+                <div class="certificate-line"></div>
+
+                <p class="cert-description">
+                    For successfully completing the course
+                </p>
+
+                <h2 id="previewCourseName" class="cert-course">
+                    Course Name
+                </h2>
+
+                <p class="cert-date">
+                    Awarded on <strong id="previewDate">Date</strong>
+                </p>
+
+                <div class="certificate-signatures">
+                    <div>
+                        <strong>EduSphere</strong>
+                        <span>Learning Platform</span>
+                    </div>
+
+                    <div>
+                        <strong id="previewCertificateId">EDU-0000</strong>
+                        <span>Certificate ID</span>
+                    </div>
+                </div>
+
+                <div class="certificate-bottom">
+                    ✦ Knowledge • Skills • Achievement ✦
+                </div>
+
+            </div>
+        </div>
+
+        <button id="downloadCertificate" class="download-certificate-btn">
+            🖨️ Print / Save as PDF
+        </button>
+    </div>
+</div>
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-brand">
+            <a href="index.html" class="logo">Edu<span>Sphere.</span></a>
+            <p>Learn today. Lead tomorrow.</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="courses.html">Courses</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 EduSphere. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="js/certificates.js"></script>
+
+</body>
+</html>

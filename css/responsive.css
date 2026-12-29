@@ -1,7 +1,13 @@
 
-/* TABLET RESPONSIVE */
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
 
 @media (max-width: 992px) {
+
+    .container {
+        width: 90%;
+    }
 
     .nav-links {
         gap: 18px;
@@ -13,6 +19,11 @@
 
     .hero-text h1 {
         font-size: 43px;
+        line-height: 1.2;
+    }
+
+    .hero-text p {
+        font-size: 15px;
     }
 
     .category-grid {
@@ -26,15 +37,49 @@
     .footer-grid {
         grid-template-columns: repeat(2, 1fr);
     }
+
+    .detail-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-panel {
+        position: static;
+    }
+
+    .learning-grid,
+    .mission-grid,
+    .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-image img {
+        max-width: 100%;
+        object-fit: cover;
+    }
+
 }
 
 
-/* MOBILE RESPONSIVE */
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
 
 @media (max-width: 768px) {
 
+    body {
+        overflow-x: hidden;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+    /* NAVBAR */
+
     .navbar {
         height: 70px;
+        position: relative;
+        z-index: 1000;
     }
 
     .nav-links {
@@ -43,23 +88,39 @@
         top: 70px;
         left: 0;
         width: 100%;
-        background: white;
+        background: #ffffff;
         flex-direction: column;
-        padding: 25px;
+        align-items: flex-start;
+        gap: 20px;
+        padding: 25px 5%;
         border-bottom: 1px solid #e5edf5;
+        box-shadow: 0 12px 25px rgba(15, 40, 70, 0.08);
+        animation: mobileMenuOpen 0.3s ease;
     }
 
     .nav-links.show {
         display: flex;
     }
 
-    .nav-buttons {
+    .nav-links a {
+        width: 100%;
+        font-size: 15px;
+    }
+
+    .nav-buttons,
+    .nav-actions {
         display: none;
     }
 
     .menu-toggle {
         display: block;
+        cursor: pointer;
+        border: none;
+        background: transparent;
+        font-size: 25px;
     }
+
+    /* HERO */
 
     .hero {
         padding: 55px 0;
@@ -67,54 +128,144 @@
 
     .hero-content {
         grid-template-columns: 1fr;
+        text-align: center;
+        gap: 35px;
     }
 
     .hero-text h1 {
         font-size: 40px;
+        line-height: 1.2;
+    }
+
+    .hero-text p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        width: 100%;
     }
 
     .hero-image img {
+        width: 100%;
         height: 300px;
+        object-fit: cover;
     }
 
     .floating-card {
         left: 10px;
+        bottom: 15px;
     }
 
     .hero-info {
+        justify-content: center;
+        flex-wrap: wrap;
         gap: 25px;
     }
+
+    /* SECTION HEADINGS */
 
     .section-heading h2 {
         font-size: 27px;
     }
 
+    .section-heading p {
+        font-size: 14px;
+    }
+
+    /* CATEGORIES & COURSES */
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
     .course-grid {
         grid-template-columns: 1fr;
+        gap: 22px;
     }
+
+    .course-card {
+        width: 100%;
+    }
+
+    .course-card img {
+        height: 210px;
+        object-fit: cover;
+    }
+
+    /* WHY CHOOSE US */
 
     .why-grid {
         grid-template-columns: 1fr;
     }
 
+    /* CTA */
+
     .cta-content h2 {
         font-size: 25px;
+        line-height: 1.3;
     }
 
+    .cta-content p {
+        font-size: 14px;
+    }
+
+    /* FOOTER */
+
     .footer-grid {
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: repeat(2, 1fr);
         gap: 25px;
+    }
+
+    /* ABOUT PAGE */
+
+    .mission-grid,
+    .learning-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* COURSE DETAILS */
+
+    .detail-header h1 {
+        font-size: 30px;
+    }
+
+    .detail-visual {
+        min-height: 220px;
+    }
+
+    /* CONTACT PAGE */
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* GENERAL IMAGES */
+
+    img {
+        max-width: 100%;
     }
 
 }
 
 
-/* SMALL MOBILE */
+/* =========================================
+   SMALL MOBILE
+========================================= */
 
 @media (max-width: 480px) {
 
     .container {
         width: 92%;
+    }
+
+    .hero {
+        padding: 40px 0;
     }
 
     .hero-text h1 {
@@ -129,6 +280,14 @@
         font-size: 20px;
     }
 
+    .hero-info p {
+        font-size: 12px;
+    }
+
+    .hero-image img {
+        height: 240px;
+    }
+
     .category-grid {
         grid-template-columns: 1fr;
     }
@@ -139,10 +298,122 @@
 
     .hero-buttons {
         flex-direction: column;
+        width: 100%;
     }
 
     .hero-buttons a {
+        width: 100%;
         text-align: center;
     }
 
+    .section-heading h2 {
+        font-size: 24px;
+    }
+
+    .cta-content h2 {
+        font-size: 22px;
+    }
+
+    .course-card {
+        padding: 12px;
+    }
+
+    .detail-header h1 {
+        font-size: 25px;
+    }
+
+    .nav-logo {
+        font-size: 21px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE MENU ANIMATION
+========================================= */
+
+@keyframes mobileMenuOpen {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================================
+   SMOOTH RESPONSIVE TRANSITIONS
+========================================= */
+
+@media (prefers-reduced-motion: no-preference) {
+
+    .course-card,
+    .category-card,
+    .why-card,
+    .mission-card,
+    .learning-card,
+    .hero-buttons a {
+        transition:
+            transform 0.3s ease,
+            box-shadow 0.3s ease;
+    }
+
+}
+
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
+/* =========================================
+   TABLET NAVBAR IMPROVEMENT
+========================================= */
+
+@media (min-width: 769px) and (max-width: 992px) {
+
+    .navbar {
+        padding: 0 3%;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .nav-actions a,
+    .nav-buttons a {
+        padding: 9px 13px;
+        font-size: 12px;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+}
+
+/* Desktop menu toggle hidden */
+@media (min-width: 993px) {
+    .menu-toggle {
+        display: none;
+    }
 }
